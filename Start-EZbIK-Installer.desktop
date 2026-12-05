@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=EZbIK Auto Install All
+Comment=Open terminal and install Wine + .exe auto-runner
+Exec=bash -c 'cd "$(dirname "%k")" && ./run-all.sh'
+Icon=utilities-terminal
+Terminal=true
+Categories=Utility;
